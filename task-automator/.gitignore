@@ -1,0 +1,74 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDEs and Editors
+# 理由: 個人のエディタ設定は環境ごとに異なり、他の開発者には不要
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+
+# OS Files
+# 理由: WindowsやLinuxのシステムファイル（macOSの.DS_Storeは既に上記に含まれる）
+Thumbs.db
+Desktop.ini
+.directory
+
+# Logs
+# 理由: アプリケーションログには機密情報が含まれる可能性があり、リポジトリを肥大化させる
+*.log
+logs/
+
+# Local development files
+# 理由: 開発中の一時ファイルやテストデータ
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Database files
+# 理由: ローカルのSQLiteファイルなどには個人データが含まれる可能性がある
+*.db
+*.sqlite
+*.sqlite3

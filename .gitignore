@@ -1,0 +1,14 @@
+# OS Files
+# 理由: macOSが自動生成するシステムファイルで、プロジェクトには不要
+.DS_Store
+
+# Personal notes and documentation
+# 理由: 個人的な学習メモや資料は他の開発者には不要で、プロジェクトの本体ではない
+Manual/
+
+# IDEs and Editors
+# 理由: 個人のエディタ設定は環境ごとに異なり、他の開発者には不要
+.vscode/
+.idea/
+*.swp
+*.swo
